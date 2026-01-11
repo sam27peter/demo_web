@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Resource Guardian</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="top-bar">
+    <h1>Smart Resource Guardian</h1>
+    <div class="user-profile">
+      <img src="https://i.pravatar.cc/40" alt="User" />
+      <span id="usernameDisplay"></span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="content">
+
+    <!-- Home Section -->
+    <section class="card-container">
+      <div class="resource-card water" onclick="showUsage('water')">
+        💧 Water
+      </div>
+      <div class="resource-card electricity" onclick="showUsage('electricity')">
+        ⚡ Electricity
+      </div>
+    </section>
+
+    <!-- Usage Display -->
+    <section class="usage-box" id="usageBox">
+      <h2>Hourly Usage</h2>
+      <p>Select Water or Electricity to view data</p>
+    </section>
+
+  </main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav">
+    <button onclick="setTab('rewards')">🏆 Rewards</button>
+    <button onclick="setTab('usage')">📊 Usage</button>
+    <button onclick="setTab('home')" class="active">🏠 Home</button>
+    <button onclick="setTab('challenges')">🔥 Challenges</button>
+  </nav>
+
+  <script src="script.js"></script>
+  <script src="challenges.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>
